@@ -1,0 +1,17 @@
+{
+  "id": "cooldown_text",
+  "name": "Cooldown Text",
+  "version": "0.2.3",
+  "author": "Danny",
+  "description": "Adds centered countdown text to weapon, consumable and timed player-effect HUD icons.",
+  "longDescription": "Adds centered countdown text to weapon, consumable and timed player-effect HUD icons.\n- Centered cooldown text on weapon and consumable buttons.\n- Smaller countdowns on timed player-effect icons.\n- Supports both HUD renderers and follows HUD movement and layout changes.\n- Only displays timers; actual cooldowns are unchanged.",
+  "api": "1.6",
+  "drh": "19",
+  "uses": [
+    "extends"
+  ],
+  "url": "https://github.com/rendable/DRH-Mod-Cooldown-Text/releases/download/v0.2.3/cooldown_text-0.2.3.zip",
+  "size": 5275,
+  "sha256": "5f09352b41b8a24c0d4aaacf0edf0c07f7ddc25800629915d4297437be208dbb",
+  "source": "https://github.com/rendable/DRH-Mod-Cooldown-Text"
+}
