@@ -1,0 +1,17 @@
+{
+  "id": "floor_counter",
+  "name": "Floor Counter",
+  "version": "1.0.0",
+  "author": "RB7",
+  "description": "Shows the current floor and the dungeon's last floor, like FLOOR1/4, while in a dungeon.",
+  "longDescription": "Shows which floor you are on and how many floors the dungeon has, while you are in a dungeon:\n\n- `FLOOR1/1` in a one-floor dungeon\n- `FLOOR2/3` on the second floor of three\n- `FLOOR1/4` at the start of a four-floor boss dungeon\n- `FLOOR1/55` in Ultimate Rampage: the current floor over the last floor the game sets for the run\n\nOptions in the game's **MODS** tab:\n\n- **Show floor counter**: on or off. The options below need it on.\n- **Mode**:\n  - **Original** (default): the game's own floor label, in its usual place, shows the last floor too.\n  - **Custom**: a counter you can place anywhere on the screen (top center at first).\n  - **Both**: the two at once.\n- **Allow move** (Custom or Both): while it is on, drag the custom counter with the mouse as often as you like (it shows a gold frame). Turn it off to lock the counter, so it never catches your clicks while you play. The place is saved.\n- **Text size** (Custom or Both): the custom counter's size, from 14 to 48. The HUD label keeps the game's own size.\n\nAllow move and Text size only apply to the custom counter: while the counter is hidden or in Original mode, a change to them is undone at once.\n\nWorks with **Dungeon Timer**: its clocks stay after the floor, as in `FLOOR1/4  01:19 | ...`.\n\nThe last floor is the number the game itself shows on its floor-ending screen. It is read from the game's floor object, and the HUD label is found in the game's HUD, neither of which the official `api` offers yet, so the mod is marked `extends`. It only changes the floor label's text: nothing else in the game, and it sends nothing to the servers. No key is bound.",
+  "api": "1.6",
+  "drh": "19",
+  "uses": [
+    "extends"
+  ],
+  "url": "https://github.com/Ricardo-Bertolotti/DRH-Mod-Floor-Counter/releases/download/v1.0.0/floor_counter-1.0.0.zip",
+  "size": 19740,
+  "sha256": "2f448037a5c43a0d3a515b83cdb6e6f3fcee17bb70db8a776141f9a5b224189d",
+  "source": "https://github.com/Ricardo-Bertolotti/DRH-Mod-Floor-Counter"
+}
