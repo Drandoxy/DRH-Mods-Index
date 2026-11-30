@@ -1,0 +1,17 @@
+{
+  "id": "multi_chest_opener",
+  "name": "Multi Chest Opener",
+  "version": "0.10.1",
+  "author": "iClawSuit",
+  "description": "Opens or abandons several chests at once with a slider, and shows the loot with each weapon's icon.",
+  "longDescription": "Press **UNLOCK** on a chest in the town's storage and pick how many to open: from 1 to what your keys and gold allow, with the cost shown before you confirm. Press **ABANDON** instead and the same window discards the number you pick, with a second confirmation because it cannot be undone.\n\n- Drag the slider or use **+** and **-** to pick the amount.\n- **GAME WINDOW** hands the chest back to the game's own window, so you can buy keys with gems or see the normal reveal. In discard mode it is **ONE BY ONE**, the game's single-chest abandon prompt.\n- If there is nothing to pay with, the game's own window opens directly.\n- The keys you own go first. Past them the gold buys the rest, and spending gold always asks for a second press.\n- The small and royal item boxes need no key, but the server charges their own price in gold when they open: the window shows it per chest and in total.\n- With a full weapon storage the open run stops before opening anything and leaves the chests to you. This is the game's own storage check (`hasRoomToOpenChest`), applied to every chest, the item boxes included: when it fails, the window warns and disables OPEN, as it does for a Legendary chest.\n- A purchase the server refuses is tried again a few times before the run gives up.\n- Before a chest is opened the mod checks that the account can still take what it gives: a stack already at x99 cannot be filled again, and the server refuses such a chest. When nothing fits, the run stops without spending anything.\n- The server's reason is read from the account error callback, not guessed. A `-537` (the chosen stack is full) is retried up to five times in a row, so a box of stackables keeps going while another of its drops fits and one stack at x99 does not end the run. Any other error stops the run.\n- A weapon chest whose storage has no free slot stops at once, before another key or more gold is spent. A weapon chest that still has a weapon slot but whose stackables are all full stops as well.\n- If the server refuses a chest for another reason, the run stops and says so.\n- Chests the server is still busy with are retried once.\n\nThe loot comes as a grid with the icon of everything that dropped, its name in its rarity colour and its count. Rest the cursor on a weapon to read it as the game does: the icons of its abilities, its power in a red banner and the level it asks for. English and Spanish, switched by the **EN/ES** button and remembered by the mod.\n\nIt adds **no rows** to the game's settings menu.",
+  "api": "1.5",
+  "drh": "18-19",
+  "uses": [
+    "extends"
+  ],
+  "url": "https://github.com/clawsuit/DRH-Mod-MultiChestOpener/releases/download/v0.10.1/multi_chest_opener-0.10.1.zip",
+  "size": 40849,
+  "sha256": "baabc70519ad565ac25cb9cabb086638f40901604da9f555a998744b838d31e8",
+  "source": "https://github.com/clawsuit/DRH-Mod-MultiChestOpener"
+}
