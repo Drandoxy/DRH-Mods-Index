@@ -1,0 +1,17 @@
+{
+  "id": "enter_bomb_fix",
+  "name": "Enter Bomb Fix",
+  "version": "1.0.0",
+  "author": "RB7",
+  "description": "When you die, Enter opens the chat instead of spending a health bomb.",
+  "longDescription": "When your hero dies, the revive panel opens with its revive button selected, so pressing Enter (or a controller's select button) to say something spends a health bomb.\n\nWith this mod, the panel opens with the chat selected instead: Enter opens the chat, as anywhere else. To revive with a bomb, click its button, or move to it with the arrows or the D-pad and press Enter.\n\nNothing to set. Display only: nothing is pressed for you and nothing is sent to the server. No key is bound.",
+  "api": "1.6",
+  "drh": "19",
+  "uses": [
+    "extends"
+  ],
+  "url": "https://github.com/Ricardo-Bertolotti/DRH-Mod-Enter-Bomb-Fix/releases/download/v1.0.0/enter_bomb_fix-1.0.0.zip",
+  "size": 14353,
+  "sha256": "860aa57bd04ccb9f26eea9dd638e2a9f89ea0a7f6562dc1d5a67ab4679463748",
+  "source": "https://github.com/Ricardo-Bertolotti/DRH-Mod-Enter-Bomb-Fix"
+}
