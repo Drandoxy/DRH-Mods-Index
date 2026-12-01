@@ -1,0 +1,17 @@
+{
+  "id": "popup_hider",
+  "name": "Popup Hider",
+  "version": "1.0.1",
+  "author": "RB7",
+  "description": "Hides dungeon pop-ups: floor start (and UR logo), Victory, Kill Switch, UR floor bonus.",
+  "longDescription": "Hides the pop-ups that cover the screen at the start and end of floors, so you keep sight of the action.\n\nOptions in the game's **MODS** tab, all off by default (nothing is hidden until you tick it):\n\n- **Hide all pop-ups**: ticks or unticks every pop-up below at once. It stays ticked only while all of them are.\n- **Floor start**: the START! and FLOOR 1 OF 2 banner; in Ultimate Rampage, the ULTIMATE RAMPAGE logo with its chains.\n- **Victory**: the VICTORY! banner.\n- **Kill switch**: KILL SWITCH ENGAGED (the kill switch icon by the timer stays).\n- **UR floor bonus**: the rewards shown after each Ultimate Rampage floor, and the dark curtain behind them.\n\nDisplay only: the game plays everything as usual, just invisible and click-through, so timings, rewards and what is sent to the server do not change. No key is bound.",
+  "api": "1.6",
+  "drh": "19",
+  "uses": [
+    "extends"
+  ],
+  "url": "https://github.com/Ricardo-Bertolotti/DRH-Mod-Popup-Hider/releases/download/v1.0.1/popup_hider-1.0.1.zip",
+  "size": 16040,
+  "sha256": "b48d79e41cab1fc431c7237f1a26e90336efaef7b7089cc045256b13f994c233",
+  "source": "https://github.com/Ricardo-Bertolotti/DRH-Mod-Popup-Hider"
+}
