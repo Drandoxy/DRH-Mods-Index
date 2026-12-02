@@ -1,0 +1,17 @@
+{
+  "id": "ascension_stars",
+  "name": "Ascension Stars",
+  "version": "1.0.0",
+  "author": "RB7",
+  "description": "Purple ascension stars next to hero levels: town, tooltips, map and dungeon HUD.",
+  "longDescription": "Shows each hero's level (blue star) and ascension (purple star) where the game shows a hero:\n\n- the hero bars of Training, Shop, Storage and the Tavern;\n- hero tooltips, and the Training and Tavern hero cards;\n- the world map's hero panel and its battle pop-up;\n- the dungeon HUD's level, in both HUD styles.\n\nThe stars are the game's own art. Option in the game's **MODS** tab: **Hero stars**, on by default.\n\nDisplay only: everything is read from what the game already holds, and nothing is sent to the server. No key is bound.",
+  "api": "1.6",
+  "drh": "19",
+  "uses": [
+    "extends"
+  ],
+  "url": "https://github.com/Ricardo-Bertolotti/DRH-Mod-Ascension-Stars/releases/download/v1.0.0/ascension_stars-1.0.0.zip",
+  "size": 22989,
+  "sha256": "a58833fd99652c7f895e29657e5608ab8f7c832b07f249199489534c365ab06d",
+  "source": "https://github.com/Ricardo-Bertolotti/DRH-Mod-Ascension-Stars"
+}
