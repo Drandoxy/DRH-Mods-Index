@@ -2,8 +2,8 @@
 # Copyright (c) Tutez. GPLv3: see .github/LICENSE.
 """Checks a pull request to the index.
 
-It may only add mods/<id>/<version>.json files, each checked by the
-launcher (--check-entry), or add `yanked` to an indexed one. Writes what the
+It may only add mods/<id>/<version>.json files, one a mod, each checked by
+the launcher (--check-entry), or add `yanked` to an indexed one. Writes what the
 reviewer reads, the sources' diff against the last indexed version included,
 to the job summary, and with the diffs cut shorter to the file $REPORT, which
 the Comment workflow posts on the pull request.
@@ -159,7 +159,29 @@ def held_before(before, base, path):
     held = entries_at(before, folder) - entries_at(base, folder)
     if path in held:
         return None if git("show", f"{before}:{path}") == Path(path).read_text() else path
-    return max(held, key=lambda entry: tuple(int(part) for part in Path(entry).stem.split(".")), default=None)
+    return max(held, key=version_of, default=None)
+
+
+def version_of(path):
+    return tuple(int(part) for part in Path(path).stem.split("."))
+
+
+def several_versions(added):
+    """A pull request adds one version of a mod: the launcher installs the highest, so one below
+    it would be indexed without anyone having to read it. --submit-mod makes the branch again
+    with the last version only; a commit added by hand on top of an earlier one leaves both."""
+    by_mod = {}
+    for path in added:
+        by_mod.setdefault(Path(path).parent.name, []).append(path)
+    problems = []
+    for mod, paths in sorted(by_mod.items()):
+        if len(paths) > 1:
+            versions = [Path(path).stem for path in sorted(paths, key=version_of)]
+            problems.append(
+                f"mods/{mod}: a pull request adds one version of a mod, not {' and '.join(versions)}: "
+                f"keep {versions[-1]} only, which --submit-mod does"
+            )
+    return problems
 
 
 def since_push(launcher, before, base, base_dir, before_dir, path, new, work):
@@ -244,6 +266,7 @@ def main():
                 summary += [f"## Yanks {path}", "", *fenced(json.loads(Path(path).read_text())["yanked"]), ""]
         else:
             problems.append(f"{path}: an indexed entry is never removed")
+    problems += several_versions(added)
 
     with tempfile.TemporaryDirectory() as temp:
         base_dir = Path(temp) / "base"
