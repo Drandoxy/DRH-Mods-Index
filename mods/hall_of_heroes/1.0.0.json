@@ -1,0 +1,17 @@
+{
+  "id": "hall_of_heroes",
+  "name": "Hall of Heroes",
+  "version": "1.0.0",
+  "author": "RB7",
+  "description": "Every hero's trophies, level and XP on one board, and this week's UR kill switches.",
+  "longDescription": "Every hero's trophies, level and experience on one board, and this week's Ultimate Rampage kill switches.\n\nA round button (level star, trophy, ascension star) under the options button opens the **HALL OF HEROES** board, in town and in dungeons. In town it sits under Ultimate Records' button when that mod is on. Four tabs, and the board opens on the last one you looked at:\n\n- **UR Trophies**: each hero's trophy for each Ultimate Rampage map, with levels and ascensions.\n- **Boss Trophies**: each hero's trophy for each campaign boss.\n- **Kill Switches**: each Ultimate Rampage map's kill switches this week, with the floor they start on. Point at one to read what it does.\n- **Experience**: level, XP, the next level, and the XP banked at the level cap.\n\nEach page shows its total at the top left. A hero you have not unlocked yet shows its shop price.\n\nDisplay only: everything is read from what the game already holds, and nothing is sent to the server. No key is bound.",
+  "api": "1.6",
+  "drh": "19",
+  "uses": [
+    "extends"
+  ],
+  "url": "https://github.com/Ricardo-Bertolotti/DRH-Mod-Hall-Of-Heroes/releases/download/v1.0.0/hall_of_heroes-1.0.0.zip",
+  "size": 27957,
+  "sha256": "b2bdf7d33048ee300f11bbe0164e231b465b5c5c104bccd8552520cb43e1480c",
+  "source": "https://github.com/Ricardo-Bertolotti/DRH-Mod-Hall-Of-Heroes"
+}
