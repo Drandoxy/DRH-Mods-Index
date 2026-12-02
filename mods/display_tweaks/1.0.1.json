@@ -1,0 +1,17 @@
+{
+  "id": "display_tweaks",
+  "name": "Display Tweaks",
+  "version": "1.0.1",
+  "author": "MasterAlexS",
+  "description": "Fullscreen/Borderless/Windowed, Aspect Ratio filter, custom Resolutions, Adaptive FOV, and Render Scale.",
+  "longDescription": "Adds full display, aspect ratio, resolution, viewport scaling, and internal Stage3D resolution scaling options for **Dungeon Rampage Haxe** inside **Settings -> MODS** (`Display Tweaks`).\n\n## Features\n\n- **Display Mode**: Starts on **Default** (preserves the game's startup mode only until you choose a mode), then switches cleanly between **Fullscreen**, **Borderless**, and **Windowed** modes (or toggle Fullscreen anytime with **F11** / **Alt+Enter**).\n- **Aspect Ratio**: Ordered by PC display usage (**16:9**, **16:10**, **21:9**, **4:3**, **32:9**, **5:4**, **3:2**, and **1:1**). Dynamically filters available **Resolution** choices and frames the viewport accurately in Fullscreen.\n- **Resolution**: 90 standard resolutions dynamically filtered to match the active Aspect Ratio. Resizes the window cleanly in **Windowed** mode and controls the active framing & internal rendering resolution in **Fullscreen**.\n- **View Option**: Preserved automatically across all display mode and resolution changes:\n  - **Standard** — Crisp `16:9` framing centered inside the active box.\n  - **Adaptive** — Undistorted dungeon camera expansion for `16:10`, `21:9`, `4:3`, `32:9`, `5:4`, `3:2`, and `1:1` while keeping UI sharp and centered.\n  - **Stretch** — Stretches the chosen aspect framing to fill the entire screen/window edge-to-edge without black bars.\n- **Render Scale (`10%` – `200%`)**: Scales the world rendering resolution independently (`10%`–`200%`) while keeping the HUD and Flash UI crisp at native resolution.",
+  "api": "1.6.0",
+  "drh": "16-19",
+  "uses": [
+    "extends"
+  ],
+  "url": "https://github.com/MasterAlexS/DRH-Mod-Display-Tweaks/releases/download/v1.0.1/display_tweaks-1.0.1.zip",
+  "size": 21641,
+  "sha256": "c6642a4050fb37b8a4174c8c2880f68dfa1bfdc95f3ab71fd3fbf2160cc44848",
+  "source": "https://github.com/MasterAlexS/DRH-Mod-Display-Tweaks"
+}
