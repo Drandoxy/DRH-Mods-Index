@@ -1,0 +1,17 @@
+{
+  "id": "pink_bat_invisible_power_fix",
+  "name": "Pink Bat Invisible Power Fix",
+  "version": "1.0.0",
+  "author": "RB7",
+  "description": "Shows the pink bat's invisible freezing ice bolts.",
+  "longDescription": "The ice bolts thrown by the pink bat (Mini Boss Imp), Ice Specters and Harassment Specters are invisible in the game: they hit and freeze you, but nothing is drawn. Their art is empty in the game's projectile library.\n\nWith this mod, each ice bolt shows the game's own ice ring (the same ring the charge-up effect uses), so you can see it coming and dodge it.\n\nNothing to set. Display only: the bolts' path, speed and damage are unchanged and nothing is sent to the server. It only listens while one of those monsters is alive, adds the ring once per bolt and keeps nothing after; if a game update brings the bolt's art back, the mod leaves it alone.",
+  "api": "1.6",
+  "drh": "19",
+  "uses": [
+    "extends"
+  ],
+  "url": "https://github.com/Ricardo-Bertolotti/DRH-Mod-Pink-Bat-Invisible-Power-Fix/releases/download/v1.0.0/pink_bat_invisible_power_fix-1.0.0.zip",
+  "size": 14949,
+  "sha256": "265383874d573f02407eb6165945e41e43cde99eb68ca72d7bf5d06d6ac141c1",
+  "source": "https://github.com/Ricardo-Bertolotti/DRH-Mod-Pink-Bat-Invisible-Power-Fix"
+}
