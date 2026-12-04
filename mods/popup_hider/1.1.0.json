@@ -1,0 +1,17 @@
+{
+  "id": "popup_hider",
+  "name": "Popup Hider",
+  "version": "1.1.0",
+  "author": "RB7",
+  "description": "Hides pop-ups: floor start (and UR logo), Victory, UR floor bonus, Kill Switch, the revive king and friend notices.",
+  "longDescription": "Hides the pop-ups that cover the screen at the start and end of floors, so you keep sight of the action, plus the king on the revive panel and the friend notices that slide in.\n\nOptions in the game's **MODS** tab, all off by default (nothing is hidden until you tick it):\n\n- **Hide all pop-ups**: ticks or unticks every pop-up below at once. It stays ticked only while all of them are.\n- **Floor start**: the START! and FLOOR 1 OF 2 banner; in Ultimate Rampage, the ULTIMATE RAMPAGE logo with its chains.\n- **Victory**: the VICTORY! banner.\n- **UR floor bonus**: the rewards shown after each Ultimate Rampage floor, and the dark curtain behind them.\n- **Kill switch**: KILL SWITCH ENGAGED (the kill switch icon by the timer stays).\n- **King on death**: Lord Dinglepus and his taunt on the revive panel (the revive buttons stay).\n- **Friend online/offline**: the \"is now online / offline\" notices (still written in the chat log).\n- **Player joined/left game**: the \"joined / left your dungeon\" notices (still written in the chat log).\n\nDisplay only: the game plays everything as usual, just invisible and click-through, so timings, rewards and what is sent to the server do not change. No key is bound.",
+  "api": "1.6",
+  "drh": "19",
+  "uses": [
+    "extends"
+  ],
+  "url": "https://github.com/Ricardo-Bertolotti/DRH-Mod-Popup-Hider/releases/download/v1.1.0/popup_hider-1.1.0.zip",
+  "size": 17087,
+  "sha256": "9483a6307edde6a5e0478b9a119fa73a823ca293a1fbe10295eb83b0ba3379bb",
+  "source": "https://github.com/Ricardo-Bertolotti/DRH-Mod-Popup-Hider"
+}
