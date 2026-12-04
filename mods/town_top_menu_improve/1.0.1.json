@@ -1,0 +1,17 @@
+{
+  "id": "town_top_menu_improve",
+  "name": "Town Top Menu Improve",
+  "version": "1.0.1",
+  "author": "RB7",
+  "description": "Wider town top bar: big centered coins and gems, short numbers, a daily button and keys to switch town screens.",
+  "longDescription": "Makes the town's top bar (the wooden scroll with the title, coins and gems) wider on both sides, with bigger coin and gem boxes, so even the largest coin amounts (up to 4.294.967.295) show in full, centered, instead of shrinking.\n\n- **Coins** and **Gems**: Full (2.345.789) or Short (23.6k, 2.34m, 4.29b). Short keeps three digits and never rounds up.\n- **Daily button**: on every town screen, a small daily box with a gem, left of the coins, opens the game's daily reward window (where you can also reroll it with gems), the same window as the game's own Home key on the town screen. Hover it for a tooltip, like the Crew Bonus one. Long titles such as WORLD MAP get a little smaller to make room for it.\n- **Screen keys**: in town, your Move keys (the arrows and WASD by default) switch screens in the order of the buildings: Tavern, Training, Shop, Coliseum (once it is open), Storage. Right or up goes to the next one, left or down to the previous one. On the World Map they turn the map's pages instead. They do nothing while you type in the chat or a window is open, and nothing changes in dungeons. Turn them off in MODS.\n- The Coliseum screen shows COLISEUM as its title (the game leaves the last screen's title there).\n\nDisplay and shortcuts only: no reward, price or server exchange changes. The bar changes only while it is on screen, the numbers update only when your coins or gems change, and everything is given back when you leave town or turn the mod off.",
+  "api": "1.6",
+  "drh": "19",
+  "uses": [
+    "extends"
+  ],
+  "url": "https://github.com/Ricardo-Bertolotti/DRH-Mod-Town-Top-Menu-Improve/releases/download/v1.0.1/town_top_menu_improve-1.0.1.zip",
+  "size": 24180,
+  "sha256": "2372085a55b99c7d2271a6ef3cf48948fe1b671cbc0d08d58532ab2c1bd69224",
+  "source": "https://github.com/Ricardo-Bertolotti/DRH-Mod-Town-Top-Menu-Improve"
+}
