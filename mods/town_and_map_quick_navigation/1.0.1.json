@@ -1,0 +1,17 @@
+{
+  "id": "town_and_map_quick_navigation",
+  "name": "Town and Map Quick Navigation",
+  "version": "1.0.1",
+  "author": "RB7",
+  "description": "In town, your move keys switch screens (Tavern, Training, Shop, Coliseum, Storage) and turn World Map pages.",
+  "longDescription": "In town, your Move keys (the arrows and WASD by default) switch screens in the order of the buildings: Tavern, Training, Shop, Coliseum (once it is open), Storage, and around again. Right or up goes to the next one, left or down to the previous one. On the World Map they turn the map's pages instead.\n\n- Uses your own Move keys from CONTROLS, so it follows your bindings.\n- Does nothing while you type in the chat or a window is open, and nothing changes in dungeons.\n- Opens each screen the same way as its building's button.\n- Nothing to set: to turn it off, disable the mod in the launcher.\n\nWorks alone, and together with Town Top Menu Improve (which had this feature before 2.0.0).",
+  "api": "1.7",
+  "drh": "20",
+  "uses": [
+    "extends"
+  ],
+  "url": "https://github.com/Ricardo-Bertolotti/DRH-Mod-Town-And-Map-Quick-Navigation/releases/download/v1.0.1/town_and_map_quick_navigation-1.0.1.zip",
+  "size": 15673,
+  "sha256": "65cd01a2d45a480ba80d57f0a891585f978c438f00d9086a1e54cd0690bf57ef",
+  "source": "https://github.com/Ricardo-Bertolotti/DRH-Mod-Town-And-Map-Quick-Navigation"
+}
