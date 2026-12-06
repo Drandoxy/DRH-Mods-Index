@@ -1,0 +1,17 @@
+{
+  "id": "friend_only_bug_fix",
+  "name": "Friend Only Bug Fix",
+  "version": "1.0.0",
+  "author": "RB7",
+  "description": "Next and retry keep your map Friends Only choice instead of going public.",
+  "longDescription": "In the game, a dungeon you start private (\"Play with friends only\" ticked on the map) only stays private until its end. When you press Next, or retry the same dungeon, the next one opens public and strangers can join.\n\nWith this mod, Next and retry keep the choice you made the last time you pressed Battle on the map: private stays private, public stays public. The choice is kept until you press Battle again, through:\n\n- Next, to the next dungeon,\n- retry, the same dungeon again,\n- the restart of a restart mod,\n- leaving to town or joining a friend's game: the next dungeon you start yourself gets your choice back.\n\nJoining a friend puts you in the friend's game as it is: the mod does not change that game. The choice lasts for the session, like the map's checkbox, and starts again from the map's Battle button after the game restarts.\n\nNothing to set and no key bound. It only restores your own choice: nothing extra is sent to the server.",
+  "api": "1.6",
+  "drh": "20",
+  "uses": [
+    "extends"
+  ],
+  "url": "https://github.com/Ricardo-Bertolotti/DRH-Mod-Friend-Only-Bug-Fix/releases/download/v1.0.0/friend_only_bug_fix-1.0.0.zip",
+  "size": 14961,
+  "sha256": "9ee8fb25a20c536e7625536e37b601dc30981b85c982115cf2f2299b39a90a7b",
+  "source": "https://github.com/Ricardo-Bertolotti/DRH-Mod-Friend-Only-Bug-Fix"
+}
