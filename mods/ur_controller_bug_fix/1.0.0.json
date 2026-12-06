@@ -1,0 +1,17 @@
+{
+  "id": "ur_controller_bug_fix",
+  "name": "UR Controller Bug Fix",
+  "version": "1.0.0",
+  "author": "RB7",
+  "description": "Controller keeps working when a UR floor ends, and the chat no longer gets stuck gray.",
+  "longDescription": "Fixes two game bugs that hit controller players, mostly in Ultimate Rampage.\n\n- **Controller stops when a floor ends.** When someone passes the gate, the game shows the floor bonus\n  pop-up for about 5 seconds and puts the controller in menu mode, though the pop-up has no button to\n  choose: your hero stops moving while the keyboard still works. With this mod the controller stays in\n  play during that pop-up. The pop-up still shows and closes on its own; other menus (revive panel,\n  settings) keep the game's menu controls.\n- **Chat stuck gray.** If you open the chat right after a floor starts, the game puts the box back to its\n  gray hint about a second later: what you type stays gray and Enter does not send it. With this mod the\n  box comes back to normal on your next key, and your message sends.\n\nNo settings: install it and play. Works alone, and together with Popup Hider and Enter Bomb Fix.",
+  "api": "1.6",
+  "drh": "19",
+  "uses": [
+    "extends"
+  ],
+  "url": "https://github.com/Ricardo-Bertolotti/DRH-Mod-UR-Controller-Bug-Fix/releases/download/v1.0.0/ur_controller_bug_fix-1.0.0.zip",
+  "size": 15478,
+  "sha256": "ee64e7d292fcde2c3c830a6c797fe96d5ace2b78323ec70b6ab05f0675bfe0e9",
+  "source": "https://github.com/Ricardo-Bertolotti/DRH-Mod-UR-Controller-Bug-Fix"
+}
