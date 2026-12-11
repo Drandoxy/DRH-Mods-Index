@@ -1,7 +1,7 @@
 {
   "id": "inventory_merchant",
   "name": "Inventory Merchant",
-  "version": "0.1.25",
+  "version": "0.1.27",
   "author": "Drandox",
   "description": "Shows weapon levels and modifiers in storage, and sells many weapons at once with type, rarity and level filters.",
   "longDescription": "Sell many weapons at once from the inventory.\n\n- Weapon cards in storage show their level star and modifier icons (the same display as Ascension Helper; when both mods run, Inventory Merchant draws it).\n- A money bag button in the top-right corner of the Loot tab opens the **Sell Weapons** window.\n- Filter by **hero** first, then **type**, **rarity** and **level**. With heroes chosen, the other filters offer only what storage holds for them (types the heroes can use); type, rarity and level do not narrow each other. Each filter accepts several choices at once: click options to toggle them, the list stays open and chosen rows glow. **ALL** clears the other choices and closes the list. A click outside closes it. The weapon list updates at once.\n- Click weapons to select them. **SELECT: ALL** selects every weapon that matches the filters on every page, **NONE** clears the selection.\n- The right panel shows the selected count per rarity and the coins they bring.\n- **SELL** asks for confirmation, listing each rarity on its own row and the income, then sells the weapons one at a time with the game's own sell request. Equipped weapons are never sold. While selling, a progress popup shows the count with a STOP button. When done, a result popup in the same style as Chest Hunter's chest results shows the total and every sold weapon (its tile, level and modifiers, marked SOLD), 100 a page (arrows or swipe for more), closed with OK.\n\nLogs go to the game's mod log.",
@@ -10,8 +10,8 @@
   "uses": [
     "extends"
   ],
-  "url": "https://github.com/Drandoxy/DRH-Mod-Inventory-Merchant/releases/download/v0.1.25/inventory_merchant-0.1.25.zip",
-  "size": 75619,
-  "sha256": "38e6cbde85105ce0f0826bd5755dba400f842d6a3769470af689873c71878428",
+  "url": "https://github.com/Drandoxy/DRH-Mod-Inventory-Merchant/releases/download/v0.1.27/inventory_merchant-0.1.27.zip",
+  "size": 74151,
+  "sha256": "9531202ecfc3c145a6950bca1a6f27fcb4a656ed5746b627ac8c0c0f03bb19c6",
   "source": "https://github.com/Drandoxy/DRH-Mod-Inventory-Merchant"
 }
