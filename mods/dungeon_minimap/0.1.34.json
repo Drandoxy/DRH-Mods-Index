@@ -1,7 +1,7 @@
 {
   "id": "dungeon_minimap",
   "name": "Dungeon Minimap",
-  "version": "0.1.28",
+  "version": "0.1.34",
   "author": "Drandox",
   "description": "A zoomable dungeon map with walls, chests, party markers, and gold and XP counters.",
   "longDescription": "A zoomable map with dungeon-specific palettes, walls, purple breakable-wall markers, chests, and party portraits. The footer shows gold and XP collected during the run.\n\nUse **- / +** to zoom. At higher zoom, the map follows you. Drag inside the map to look around, or drag the header to move the panel. Drag a bottom corner to resize. Click the lock beside the zoom buttons to resize width and height independently. At 1x zoom, the whole floor fits the panel without stretching. The mod remembers your layout, zoom, and lock setting. Use **Reset minimap size and location** in Settings to restore the default panel size and position.\n\nClick the **castle button** to show full gate type codes below the gold and XP counters. Green means gate details are enabled. For a color report, include the map, these details, and the gate in the game in your screenshot. Details show the exact tile ID, assigned mode, map color, full exit gate code/name, and trigger/breakable state, without listing unrelated props. Click again to hide them.\n\nExit colors follow Xk's Minimap: orange for a trigger, purple for enemy kills, cyan for a breakable blocker, green for open, red for closed, and grey for unknown. When a far gate has not loaded yet, its exit shows the color its room layout predicts, striped with grey, until the gate itself arrives.\n\nPress **Ctrl + Shift + M** to turn the map on or off. You can rebind it in Settings -> Controls. Turning it off releases the map graphics and stops updates. The mod remembers whether it was on.\n\nBased on [Xk's Minimap](https://github.com/Xkaka505/DRH-Mod-Minimap). Use one minimap mod at a time. This mod can run alongside [Party DPS Meter](https://github.com/Drandoxy/DRH-Mod-Party-DPS-Meter), which uses the same player colors.",
@@ -10,8 +10,8 @@
   "uses": [
     "extends"
   ],
-  "url": "https://github.com/Drandoxy/DRH-Mod-Dungeon-Minimap/releases/download/v0.1.28/dungeon_minimap-0.1.28.zip",
-  "size": 61170,
-  "sha256": "3fc88aa89ebad9750ff475863783ab76ace6536ada478fef11478153769a5c36",
+  "url": "https://github.com/Drandoxy/DRH-Mod-Dungeon-Minimap/releases/download/v0.1.34/dungeon_minimap-0.1.34.zip",
+  "size": 56279,
+  "sha256": "b8d765dfc262275e07e9373e55ff3b5abd1cded89b737d49a4e61697a7424ab8",
   "source": "https://github.com/Drandoxy/DRH-Mod-Dungeon-Minimap"
 }
