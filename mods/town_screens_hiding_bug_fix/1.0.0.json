@@ -1,0 +1,17 @@
+{
+  "id": "town_screens_hiding_bug_fix",
+  "name": "Town Screens Hiding Bug Fix",
+  "version": "1.0.0",
+  "author": "RB7",
+  "description": "Brings back the town top bar and screen panels when fast screen changes leave them off the screen.",
+  "longDescription": "Fixes a game bug: switch town screens quickly and parts of them can stay off the screen until you leave town: the top bar with your coins and gems, the Storage item grid and hero picker, the Shop, Tavern and Training panels.\n\n- One second after each town screen opens, the mod checks the top bar and those panels and puts back any the game left off the screen.\n\nWhy it happens: each part slides in when its screen opens, and the slide ends where the part is when it starts. A second slide that starts while the first is still moving ends off the screen, and every later slide stays there.\n\nNothing to set. Display only: nothing is sent to the server, no key is bound, and it does nothing while the screens are fine.",
+  "api": "1.7",
+  "drh": "20",
+  "uses": [
+    "extends"
+  ],
+  "url": "https://github.com/Ricardo-Bertolotti/DRH-Mod-Town-Screens-Hiding-Bug-Fix/releases/download/v1.0.0/town_screens_hiding_bug_fix-1.0.0.zip",
+  "size": 15521,
+  "sha256": "0e88cb6b04958e47372e556c9291b6c586883f251c16e484e65debcab3adbd8d",
+  "source": "https://github.com/Ricardo-Bertolotti/DRH-Mod-Town-Screens-Hiding-Bug-Fix"
+}
