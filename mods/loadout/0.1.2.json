@@ -1,0 +1,17 @@
+{
+  "id": "loadout",
+  "name": "Loadout",
+  "version": "0.1.2",
+  "author": "Josh-M2",
+  "description": "Weapon loadouts for each hero in town.",
+  "longDescription": "Loadout saves three weapon presets per hero in the town inventory. Select a hero in **Town → Inventory → Weapons** and open **Loadout** to preview or manage their sets.",
+  "api": "1.6",
+  "drh": "20",
+  "uses": [
+    "extends"
+  ],
+  "url": "https://github.com/Josh-M2/DRH-Mod-Loadout/releases/download/v0.1.2/loadout-0.1.2.zip",
+  "size": 24161,
+  "sha256": "0ad6047acd6ace53bb651b83c3007113c1003c1e5da001066b66677ec44ef2ad",
+  "source": "https://github.com/Josh-M2/DRH-Mod-Loadout"
+}
