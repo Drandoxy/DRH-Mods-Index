@@ -1,0 +1,17 @@
+{
+  "id": "friends_tracker_board",
+  "name": "Friends Tracker Board",
+  "version": "1.1.0",
+  "author": "RB7",
+  "description": "Your friends in one table, with their hero, trophies and dungeon, search and filters, and a button to join them.",
+  "longDescription": "All your friends in one table, so you see who is playing, where, and can join them with one click.\n\n- Each row has the friend's hero, Steam picture, ascension, trophies, the dungeon they are in or the town, and how long they have been there. Offline friends show when you last saw them online.\n- Ultimate Rampage maps have (UR) after their name, like Arena (UR).\n- Search by name, and filter by map with words like ruins, 2-2 or boss.\n- One click shows only Ultimate Rampage, only Icewater Caverns 2-2 or only the friends in town.\n- Keep up to five sets of filters as presets. Click a plus to save the filters you have now, click its number to use them again, and right-click it to erase it.\n- Click the star next to a friend to make them a favorite. Favorites always come first, and one button shows only them.\n- Sort by friend or by map, from A to Z or from Z to A, by time, with the most recent or the longest first, or by trophies or ascension, with the highest or the lowest first.\n- Show only the friends who are online, or all of them.\n- The board remembers your searches and choices, even after you close the game. The Erase all filters button puts them back to the start and keeps your favorites and presets.\n- The Join button takes you to your friend's dungeon.\n- The button next to the X makes the board fill the screen, and puts it back.\n\nPress F to open or close the board, in town or in a dungeon. Esc closes it too. You can change the key in the game's settings, under CONTROLS. Drag the title to move the board. The button with the circle puts it back in the middle of the screen.\n\nIn a dungeon, Join asks first, because you leave your own dungeon and lose its loot. If a dungeon was full when you tried to join, its button says Full until your friend moves on.\n\nThe time counts from when the mod sees your friend arrive. If they were already there when you started the game, the time has a plus, like 5+ min, because it can be longer. For an offline friend, seen 3 h ago is the last time the mod saw them online, while your game was open or when you closed it. They may have played since, while your game was closed. Hero, ascension and trophies are from the last time the game loaded your friends, so they can be out of date.\n\nThe mod asks the server for nothing extra. Join does what the game's own friend list does.",
+  "api": "1.7.1",
+  "drh": "21",
+  "uses": [
+    "extends"
+  ],
+  "url": "https://github.com/Ricardo-Bertolotti/DRH-Mod-Friends-Tracker-Board/releases/download/v1.1.0/friends_tracker_board-1.1.0.zip",
+  "size": 38026,
+  "sha256": "8b0f602de455a2d26b0965d4c78bd163e20552c07942ceb71790ad79050405da",
+  "source": "https://github.com/Ricardo-Bertolotti/DRH-Mod-Friends-Tracker-Board"
+}
