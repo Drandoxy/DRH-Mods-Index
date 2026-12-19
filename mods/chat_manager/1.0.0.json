@@ -1,0 +1,17 @@
+{
+  "id": "chat_manager",
+  "name": "Chat Manager",
+  "version": "1.0.0",
+  "author": "RB7",
+  "description": "A movable chat with each player's picture, search, copy, mute and quick emotes. Keeps what you typed.",
+  "longDescription": "A new chat window you can move anywhere, and a game chat that never loses what you typed.\n\n- Each line shows the player's Steam picture, hero, name, the time, and a tag that says if it is you, a friend or a random player.\n- The players on your floor sit above the log. Click one to see only their lines, and @ to write their name.\n- COPY, PASTE, MUTE, search and CLEAR. Click a player or one of their lines, then MUTE to hide their messages.\n- QUICK opens two pages of short phrases and emotes you send with one click.\n- See when your allies are typing. When an ally sends only h or here, HERE! shows over their head, or at the edge of the screen when they are away, so you know where to go.\n- While the chat is hidden, new messages show as small toasts. You can move them.\n- The game's chat bubbles stay off your screen, so they never cover the fight.\n\nPress Enter or M to open the chat, Enter again to send, and Esc to close it. You can change the M key in the game's settings, under CONTROLS. Drag the top bar to move the window.\n\nIn the MODS settings you can go back to the Original chat, and change the transparency and size of the chat and of the toasts.\n\nIn both chats, what you typed and did not send comes back after a floor change, a new dungeon or a restart of the game.\n\nNothing extra goes to the server. Only your own messages are sent, and the typing bubble, as with the game's chat.",
+  "api": "1.7.1",
+  "drh": "21",
+  "uses": [
+    "extends"
+  ],
+  "url": "https://github.com/Ricardo-Bertolotti/DRH-Mod-Chat-Manager/releases/download/v1.0.0/chat_manager-1.0.0.zip",
+  "size": 37126,
+  "sha256": "3e93a3a8e2a4a5e2584b896fdfcd799903b622573d1557c5bc793680610b4426",
+  "source": "https://github.com/Ricardo-Bertolotti/DRH-Mod-Chat-Manager"
+}
