@@ -1,0 +1,17 @@
+{
+  "id": "hero_quick_switch",
+  "name": "Hero Quick Switch",
+  "version": "1.1.1",
+  "author": "RB7",
+  "description": "Two presets of hero and friend: one key switches your hero and joins your friend's dungeon.",
+  "longDescription": "Two presets, each a hero and a friend, on a small board you can move and hide:\n\n- **Carry** (key 5) and **Switch** (key 6): each switches to its hero, then joins its friend's dungeon. In town and on a dungeon's results screen it goes straight there. On a dungeon floor it leaves first, then switches and joins, in about a second.\n- From floor 2 of an Ultimate Rampage both keys do nothing, so a slip of the finger never loses your run.\n- Click a hero to choose among the game's heroes, with their level and ascension (locked ones are gray).\n- Click a friend to choose among your online friends: Steam picture and current hero, where they are, a search box, A-Z or Z-A, a scroll bar.\n- Key 4 or the red X hides the board; drag its title to move it. Keys can be changed on the CONTROLS page, and the board shows them.\n\nOnly what you could click yourself, one step at a time: the Tavern's hero switch, the dungeon's exit button and the friend list's join. A full dungeon refuses the join, as it does by hand.",
+  "api": "1.7.1",
+  "drh": "21",
+  "uses": [
+    "extends"
+  ],
+  "url": "https://github.com/Ricardo-Bertolotti/DRH-Mod-Hero-Quick-Switch/releases/download/v1.1.1/hero_quick_switch-1.1.1.zip",
+  "size": 26495,
+  "sha256": "6ef39b4d734932cca5b354a70a8613f7317c9ad3db5aba920f7c7d0dbf12a664",
+  "source": "https://github.com/Ricardo-Bertolotti/DRH-Mod-Hero-Quick-Switch"
+}
