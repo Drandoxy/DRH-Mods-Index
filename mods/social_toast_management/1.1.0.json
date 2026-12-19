@@ -1,0 +1,17 @@
+{
+  "id": "social_toast_management",
+  "name": "Social Toast Management",
+  "version": "1.1.0",
+  "author": "RB7",
+  "description": "Friend online/offline and joined/left toasts where you want them, any size, for every player.",
+  "longDescription": "The friend online/offline and joined/left dungeon toasts, your way:\n\n- Put them where you want (Move toasts, then drag the sample); pick their size, transparency and time on screen.\n- The hero's picture (an option), the player's picture, then the name over the status.\n- Joined/online in green, left/offline in red, with a FRIEND or RANDOM tag in dungeons.\n- Joined/left for every player who comes or goes after you, not only friends.\n- One at a time, like the game's own: the next waits its turn.\n- Turn off online/offline, or joined/left for everyone, friends only or randoms only.\n- They never take a click: a button under a toast still works.\n\nDisplay only: the game still writes each one in the chat log. With Popup Hider, its Friends on/off and Players join/left options hide these toasts too.",
+  "api": "1.7.1",
+  "drh": "21",
+  "uses": [
+    "extends"
+  ],
+  "url": "https://github.com/Ricardo-Bertolotti/DRH-Mod-SocialToastManagement/releases/download/v1.1.0/social_toast_management-1.1.0.zip",
+  "size": 21714,
+  "sha256": "30f7ba34783c11ae4db5afd1cc9e513ef324544c78c89ef315349e23f4e09a21",
+  "source": "https://github.com/Ricardo-Bertolotti/DRH-Mod-SocialToastManagement"
+}
