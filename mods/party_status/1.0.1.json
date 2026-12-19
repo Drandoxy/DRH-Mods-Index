@@ -1,0 +1,17 @@
+{
+  "id": "party_status",
+  "name": "Party Status",
+  "version": "1.0.1",
+  "author": "RB7",
+  "description": "Your party's life, mana and Buster on one board, with pets, power-ups and UR bombs.",
+  "longDescription": "One board with every player on your dungeon floor, so you see how your party is doing at a glance.\n\n- Each row has the hero with its ascension star, the player's Steam picture, name, hero and level, and a tag that says if it is you, a friend or a random player.\n- Their pet and its name. The pet fades while it is down.\n- The two power-ups they brought and how many are left.\n- In Ultimate Rampage, the Health Bombs and Party Bombs each player has left.\n- Their Dungeon Buster, life and mana bars. The Buster fist glows when the Buster is full.\n- A player waiting to be revived shows in red, in turn with the death icon.\n\nPress 8 to show or hide the board. You can change the key in the game's settings, under CONTROLS. Drag the title to move the board.\n\nIn the MODS settings you can add your own hero at the top, switch to a compact board, and change the board's size and transparency.\n\nInformation only. Nothing is sent to the server, and the board does no work while it is hidden or while you are in town.",
+  "api": "1.7.1",
+  "drh": "21",
+  "uses": [
+    "extends"
+  ],
+  "url": "https://github.com/Ricardo-Bertolotti/DRH-Mod-Party-Status/releases/download/v1.0.1/party_status-1.0.1.zip",
+  "size": 27146,
+  "sha256": "931119955aa8815354444554faf47976e5ed4d453e02bc0a1fe3e9053061b781",
+  "source": "https://github.com/Ricardo-Bertolotti/DRH-Mod-Party-Status"
+}
