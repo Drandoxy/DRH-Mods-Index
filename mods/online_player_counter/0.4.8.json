@@ -1,0 +1,17 @@
+{
+  "id": "online_player_counter",
+  "name": "Online Player Counter",
+  "version": "0.4.8",
+  "author": "Drandox",
+  "description": "Shows about how many players are online: in each dungeon on the world map and in town.",
+  "longDescription": "Shows about how many players are online and where.\n\n- World map: under each dungeon, about how many players are in it (\"~2-3\"), and the dungeon glows in the colour of how busy it is. The dungeon window shows the same next to its population.\n- Town: a small list in the header: how many are fighting, about how many play Ultimate Rampage, and how many are in town.\n\nThe game only says how busy a dungeon is (Quiet, Active, Popular, Bustling, Rampaging) and how many heroes are in dungeons in all, so the numbers per dungeon are estimates. The in-town number is Steam's count of players with the game open, less those fighting.",
+  "api": "1.5.0",
+  "drh": "21",
+  "uses": [
+    "extends"
+  ],
+  "url": "https://github.com/Drandoxy/DRH-Mod-Online-Player-Counter/releases/download/v0.4.8/online_player_counter-0.4.8.zip",
+  "size": 24900,
+  "sha256": "092d57551e366117aaf2ffb6c7f9e402d936f353b75e68d0279e182418082396",
+  "source": "https://github.com/Drandoxy/DRH-Mod-Online-Player-Counter"
+}
