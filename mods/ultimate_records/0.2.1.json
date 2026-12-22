@@ -1,0 +1,17 @@
+{
+  "id": "ultimate_records",
+  "name": "Ultimate Records",
+  "version": "0.2.1",
+  "author": "THEYAKUZI",
+  "description": "Your best Ultimate Rampage floor for every hero on every map, this week and ever, and the legendary chests left.",
+  "longDescription": "See at a glance how deep each of your heroes got on each Ultimate Rampage map, and what you still need this week. Handy to pick who plays which hero before a duo or trio run.\n\nOpen it from the **round chest button** under the options button, on the town's home screen and in dungeons, or with the **U** key. You can change the key under CONTROLS. The setting **Dungeon button** keeps the button in town only.\n\n- **This week:** each hero's floor on each map, as the game's server counts it for the week. Colors and icons show the best goal reached, from the legendary chest to the last floor. Separate views show one goal at a time, with a green check where you got it.\n- **Compare:** your week next to a friend's. Your friend presses COPY MINE and sends you the text, and you press PASTE FRIEND. The mod itself sends nothing.\n- **Best ever:** the deepest floor each hero reached on each map, from the runs you play with this mod, plus this week's. Floor 55, the last one, is in yellow.\n- **Recent runs:** your runs of this week and last week, with the time, the weapons, pet and items you took, and the map's kill switches.\n\nClick a hero or a map to show only that one, and hold **Ctrl** to choose more than one. Double click the board for full screen. **HELP** explains every tab. ORIGINAL shows each tab as the simple board it was before.",
+  "api": "1.7.1",
+  "drh": "21",
+  "uses": [
+    "extends"
+  ],
+  "url": "https://github.com/THEYAKUZI/DRH-Mod-Records/releases/download/v0.2.1/ultimate_records-0.2.1.zip",
+  "size": 62533,
+  "sha256": "e8e38bc777024709bd201fd5318f6cf295ed2b6fa9eba548bcc41cac8cf6d949",
+  "source": "https://github.com/THEYAKUZI/DRH-Mod-Records"
+}
