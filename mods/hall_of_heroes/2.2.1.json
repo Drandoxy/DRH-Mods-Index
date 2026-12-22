@@ -1,0 +1,17 @@
+{
+  "id": "hall_of_heroes",
+  "name": "Hall of Heroes",
+  "version": "2.2.1",
+  "author": "RB7",
+  "description": "Every hero's trophies, level and XP on one board, and a guide to the UR kill switches.",
+  "longDescription": "Every hero's trophies, level and experience on one board, and the Ultimate Rampage kill switches.\n\nA round button (level star, trophy, ascension star) under the options button opens the **HALL OF HEROES** board, in town and in dungeons. It sits under Ultimate Records' button when that mod is on. Four tabs, and the board opens on the last one you looked at:\n\n- **UR Trophies:** each hero's level, ascension and trophy count on top, then the trophy for each Ultimate Rampage map.\n- **Boss Trophies:** each hero's trophy for each campaign boss. Trophies stay after ascending.\n- **Kill Switches:** this week's kill switches by map or by floor, and a guide to every one in the game. Point at one to read what it does. Below are the floors to finish for the legendary chest (15), the 25 gems (20) and the trophy (25).\n- **Experience:** level, XP, the next level, the XP lost past the level cap, and a short guide to the level cap and ascension.\n\nClick a hero, a map or a boss to show only that one, and hold **Ctrl** to choose more than one. The totals at the top left follow your choice. **HELP** explains every tab.\n\nDouble click the board for full screen, and again for normal size. Kill Switches in full screen shows only the table, ready for your own screenshot.\n\nA hero you have not unlocked yet says so, with its price in the shop.\n\nSetting in MODS: **Dungeon button** (on by default) shows the button in dungeons too; turn it off to keep it in town only.\n\nIn a dungeon, a click on the board never moves or attacks with your hero.\n\nDisplay only: everything is read from what the game already holds, and nothing is sent to the server. The **I** key opens or closes the board (rebind it under CONTROLS).",
+  "api": "1.7.1",
+  "drh": "21",
+  "uses": [
+    "extends"
+  ],
+  "url": "https://github.com/Ricardo-Bertolotti/DRH-Mod-Hall-Of-Heroes/releases/download/v2.2.1/hall_of_heroes-2.2.1.zip",
+  "size": 46520,
+  "sha256": "cad7082b70a8da0e956ce857554330a3972740f97e514b289bb9b24692acc723",
+  "source": "https://github.com/Ricardo-Bertolotti/DRH-Mod-Hall-Of-Heroes"
+}
