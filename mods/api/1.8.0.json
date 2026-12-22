@@ -1,0 +1,16 @@
+{
+  "id": "api",
+  "name": "API",
+  "version": "1.8.0",
+  "author": "Tutez",
+  "description": "The official API every mod builds on: a stable layer over the game, so mods keep working across its updates.",
+  "longDescription": "Every mod builds on it: a stable layer over the game, so mods keep working across its updates. The launcher installs it automatically.",
+  "drh": "21",
+  "uses": [
+    "extends"
+  ],
+  "url": "https://github.com/Tutez64/DRH-Mod-API/releases/download/v1.8.0/api-1.8.0.zip",
+  "size": 68435,
+  "sha256": "528a4b910fad43bed405446ac59ac6ce66df996c73c8dd0b334861d2762250a7",
+  "source": "https://github.com/Tutez64/DRH-Mod-API"
+}
