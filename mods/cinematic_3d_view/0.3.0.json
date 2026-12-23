@@ -1,0 +1,17 @@
+{
+  "id": "cinematic_3d_view",
+  "name": "Cinematic 3D View",
+  "version": "0.3.0",
+  "author": "Drandox",
+  "description": "Makes the dungeon look 3D: the floor leans back and everything on it stands upright, with colour filters and zoom out.",
+  "longDescription": "Makes the dungeon look 3D and gives it a film look. The game's own art is used: the floor leans away from you, what is far gets smaller, and walls, trees, heroes and monsters stand upright on it.\n\n- Colour filters for the dungeon: Golden, Vivid or Moonlight. The HUD keeps its own colours.\n- Zoom out to see more of the dungeon, up to nearly a whole floor.\n- The view sways a little to the side you walk to.\n- Clicking and aiming with the mouse still hits the spot you point at.\n- Only the picture changes. Positions, hits and what the server gets are the same as without the mod.\n\nIt costs some FPS, more the farther you zoom out. The filters cost next to nothing.",
+  "api": "1.5.0",
+  "drh": "21",
+  "uses": [
+    "extends"
+  ],
+  "url": "https://github.com/Drandoxy/DRH-Mod-Cinematic-3D-View/releases/download/v0.3.0/cinematic_3d_view-0.3.0.zip",
+  "size": 27884,
+  "sha256": "58a0a3fbac19bad7709395d65487fa00724d963ddaea06da8b51f0a34097152d",
+  "source": "https://github.com/Drandoxy/DRH-Mod-Cinematic-3D-View"
+}
