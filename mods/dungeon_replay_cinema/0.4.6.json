@@ -1,0 +1,17 @@
+{
+  "id": "dungeon_replay_cinema",
+  "name": "Dungeon Replay Cinema",
+  "version": "0.4.6",
+  "author": "Drandox",
+  "description": "Watch your dungeons again: every run is recorded in a small file and played back in the game, with a video player.",
+  "longDescription": "Watch your dungeons again. Every run is recorded in a small file (no video) and played back in the game itself.\n\n- The round play button in town, under the options, lists your replays: play or delete them, or select several and delete them at once.\n- A replay plays with a bar as under a video: jump to any moment, pause (also with Space), ten seconds back or on, speed, start over. Escape asks whether to leave.\n- Players: pick whom to follow, and add friend, block or report them.\n- Following a player shows only the time they were in the dungeon.\n- The tutorial's two films are left out of its replay.\n- Works with Party DPS Meter, which shows the damage at the moment you watch.\n\nA replay only plays in the game version it was recorded in. The newest 50 replays are kept; **Replays to keep** in MODS changes that, up to all of them.",
+  "api": "1.5.0",
+  "drh": "21",
+  "uses": [
+    "extends"
+  ],
+  "url": "https://github.com/Drandoxy/DRH-Mod-Dungeon-Replay-Cinema/releases/download/v0.4.6/dungeon_replay_cinema-0.4.6.zip",
+  "size": 67510,
+  "sha256": "08e2a430d686000b55fbdc3f3cca3b5113e1ed626f61c9bfaca8760f61e1dfd9",
+  "source": "https://github.com/Drandoxy/DRH-Mod-Dungeon-Replay-Cinema"
+}
