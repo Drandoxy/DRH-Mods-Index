@@ -1,0 +1,17 @@
+{
+  "id": "death_screen_optimized_layout",
+  "name": "Death Screen Optimized Layout",
+  "version": "1.1.0",
+  "author": "RB7",
+  "description": "A smaller knocked-out screen: a top bar and a small revive panel, so you can watch your allies.",
+  "longDescription": "A smaller knocked-out screen, so you can watch your allies while you wait:\n\n- One bar at the top middle: the spacebar hint (blue), the countdown and Exit (red), with a button to hide it.\n- A small revive panel at the bottom right (Solo and Party bombs, and the reward in Ultimate Rampage),\n  with a button to hide it.\n- A key (H by default, set in CONTROLS) hides or shows both at once.\n- Both come back on each new floor, so you never miss a revive.\n- Tab moves the keyboard from the bomb to the two small arrow buttons, and Enter then hides or shows a panel. So Enter\n  does not use a bomb by accident. The arrow keys and a controller reach them too, going up from the bomb.\n- While the revive panel is hidden, Enter never uses a bomb.\n- The king's taunt hidden.\n\nDisplay only: every button is still the game's own.",
+  "api": "1.8",
+  "drh": "21",
+  "uses": [
+    "extends"
+  ],
+  "url": "https://github.com/Ricardo-Bertolotti/DRH-Mod-DeathScreenOptimizedLayout/releases/download/v1.1.0/death_screen_optimized_layout-1.1.0.zip",
+  "size": 26668,
+  "sha256": "7c13e639dc17540d2f2e0239f2cae8c1412d7b34c15f3673425398bb3c33fe05",
+  "source": "https://github.com/Ricardo-Bertolotti/DRH-Mod-DeathScreenOptimizedLayout"
+}
