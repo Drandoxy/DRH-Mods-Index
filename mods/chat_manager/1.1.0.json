@@ -1,0 +1,17 @@
+{
+  "id": "chat_manager",
+  "name": "Chat Manager",
+  "version": "1.1.0",
+  "author": "RB7",
+  "description": "A movable chat with each player's picture, search, copy, mute and quick emotes. Keeps what you typed.",
+  "longDescription": "A new chat window you can move anywhere, and a game chat that never loses what you typed.\n\n- Each line shows the player's Steam picture, hero, name, the time, and a tag that says if it is you, a friend or a random player.\n- The players on your floor sit above the log. Click one to see only their lines, and @ to write their name.\n- COPY, PASTE, MUTE, search and CLEAR. Click a player or one of their lines, then MUTE to hide their messages.\n- QUICK opens two pages of short phrases and emotes you send with one click.\n- See when your allies are typing. When an ally sends only h or here, HERE! shows over their head, or at the edge of the screen when they are away, so you know where to go.\n- While the chat is hidden, new messages show as small toasts. You can move them.\n- The game's chat bubbles stay off your screen, so they never cover the fight.\n\nPress Enter or M to open the chat, Enter again to send, and Esc to close it. A click on the game's white chat box opens it too, ready to write, and the game's CHAT and LOG buttons show or hide it. All of this also works at the end of a floor and on the end screen of a dungeon, where Enter goes to the open chat and not to the Next button. While you are knocked out, use M or the white box, since Enter belongs to the game's panel. You can change the M key in the game's settings, under CONTROLS. Drag the top bar to move the window.\n\n**Chat interface** in the MODS settings picks the chat.\n\n- **New** is the chat above. The other options, for the transparency and size of the chat and of the toasts, and the M key are only for this one.\n- **Original** is the game's own chat, and the mod still works there. What you typed and did not send comes back after a floor change, a new dungeon or a restart of the game.\n\nNew keeps your unsent text in the same way.\n\nNothing extra goes to the server. Only your own messages are sent, and the typing bubble, as with the game's chat.",
+  "api": "1.8",
+  "drh": "21",
+  "uses": [
+    "extends"
+  ],
+  "url": "https://github.com/Ricardo-Bertolotti/DRH-Mod-Chat-Manager/releases/download/v1.1.0/chat_manager-1.1.0.zip",
+  "size": 38417,
+  "sha256": "63ef2e369705438447ab84989713d4312a419ee07f51886eac81721bfa3abd84",
+  "source": "https://github.com/Ricardo-Bertolotti/DRH-Mod-Chat-Manager"
+}
