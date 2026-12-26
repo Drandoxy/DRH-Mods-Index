@@ -1,0 +1,17 @@
+{
+  "id": "skins_recolor",
+  "name": "Skins Recolor",
+  "version": "1.0.0",
+  "author": "RB7",
+  "description": "Your own colors for heroes, pets, powers and weapons, saved as skins.",
+  "longDescription": "Your own colors for every hero, pet, power and legendary weapon, saved as skins.\n\nYour hero and pet wear the skin you choose for yourself. Other players' heroes and pets wear the one you choose for them. It is on your screen only, and nothing is sent to the server or to other players.\n\nOpen the page with the palette button under the options button, in town and in dungeons. The **Y** key opens and closes it too, and you can change that key under CONTROLS.\n\n- **HEROES** and **PETS** color every part on its own, like hair, eyes, hat and boots. Every game skin has its own parts.\n- **POWERS** colors what each power draws, split in its flame, its glow and more. The Dragon Knight's five dragons have a card each.\n- **WEAPONS** colors the legendary weapons and their aura.\n\nPress **EDIT SKIN COLOR**, click a part on the picture or in the list, then click a color. Point at a color to try it first. UNDO, REDO and RESET bring colors back, and ADVANCED takes any color you can name in HEX or RGB.\n\nPress **ON ME** or **ON OTHERS** to wear a skin. A change shows at once, also in the middle of a dungeon. Press it again to go back to DEFAULT.\n\nUnder MODS in the options you choose who shows colors in dungeons, for heroes, pets, weapons and powers each. **Everyone**, **Only me** or **None**. Heroes and pets start with Everyone, weapons and powers with Only me. What does not show keeps the game's look and costs nothing. Weapons and powers can slightly affect performance, so set them to None if the game feels slow.\n\n**COPY CODE** puts a skin on the clipboard as one line of text for a friend, or only the power or weapon you picked on the right. **PASTE CODE** shows the colors before anything is added. A code has only a name and colors, and anything else is refused.\n\nEvery list has a search, a star for favorites and an A-Z button. **HOW IT WORKS** explains every button.\n\nBlack outlines stay black, so a hero always looks drawn by the game.",
+  "api": "1.8",
+  "drh": "21",
+  "uses": [
+    "extends"
+  ],
+  "url": "https://github.com/Ricardo-Bertolotti/DRH-Mod-SkinsRecolor/releases/download/v1.0.0/skins_recolor-1.0.0.zip",
+  "size": 712974,
+  "sha256": "d837a9608a71ff4697ae3b2e7d108ed686d3cb7880a8979ea7c6612d973cfcd8",
+  "source": "https://github.com/Ricardo-Bertolotti/DRH-Mod-SkinsRecolor"
+}
