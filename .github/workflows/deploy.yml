@@ -26,6 +26,7 @@ jobs:
     runs-on: ubuntu-latest
     outputs:
       broken: ${{ steps.generate.outputs.broken }}
+      started: ${{ steps.generate.outputs.started }}
     steps:
       - uses: actions/checkout@df4cb1c069e1874edd31b4311f1884172cec0e10 # v6
 
@@ -54,6 +55,7 @@ jobs:
           APPIMAGE_EXTRACT_AND_RUN: 1
           GITHUB_TOKEN: ${{ github.token }}
         run: |
+          echo "started=$(date +%s)" >> "$GITHUB_OUTPUT"
           launcher="$RUNNER_TEMP/drhl.AppImage"
           status=0
           "$launcher" --build-index . _site/index.json "$RUNNER_TEMP/broken.json" > "$RUNNER_TEMP/build-index.txt" || status=$?
@@ -83,6 +85,27 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
+
+  # drhlauncher.com has a page for each mod: it is built again, from the index
+  # deployed here. After the deploy and on its own, so the index never waits
+  # for it. WEBSITE_TOKEN may only run that repository's workflows. GitHub stops
+  # the site's own schedule after 60 days without a commit there: this turns it
+  # on again.
+  website:
+    needs: [build, deploy]
+    runs-on: ubuntu-latest
+    permissions: {}
+    steps:
+      - name: Run the website's build
+        env:
+          GH_TOKEN: ${{ secrets.WEBSITE_TOKEN }}
+          STARTED: ${{ needs.build.outputs.started }}
+        run: |
+          workflow=repos/Tutez64/DRH-Website/actions/workflows/deploy.yml
+          if [ "$(gh api "$workflow" --jq .state)" = disabled_inactivity ]; then
+            gh api -X PUT "$workflow/enable"
+          fi
+          gh api "$workflow/dispatches" -f ref=master -f "inputs[index_since]=$STARTED"
 
   # An issue for each version that no longer installs, mentioning who can
   # fix it, closed once it installs again or is withdrawn; after the deploy,
