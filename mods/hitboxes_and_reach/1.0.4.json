@@ -1,0 +1,17 @@
+{
+  "id": "hitboxes_and_reach",
+  "name": "Hitboxes and Reach",
+  "version": "1.0.4",
+  "author": "Providence-Ghost",
+  "description": "Shows the hitboxes and attack reach of heroes and enemies, and when a miniboss's attack will land.",
+  "longDescription": "See where attacks land, yours and the enemies'.\n\n- **Hitboxes** of players and enemies. One changes color when it is in reach of an attack.\n- **Your reach**, cut at walls, for the charged attacks of hammers, Muramasa, scrolls, charms, Flame Pulse Rune and Meteor Orb.\n- **Enemy reach**, and the path of their arrows and magic.\n- **Dash dots:** where a weapon that moves you would take you.\n- **Miniboss bars:** how long until the attack really hits.\n- **Bomb warnings:** the blast area of a bomb and its countdown.\n\n**F6** hides or shows everything (change it under CONTROLS). Each part, its color and its opacity are in the MODS tab.\n\nMade with Claude.",
+  "api": "1.5",
+  "drh": "21",
+  "uses": [
+    "extends"
+  ],
+  "url": "https://github.com/Providence-ghost/DRH-Mod-Hitboxes-and-Reach/releases/download/v1.0.4/hitboxes_and_reach-1.0.4.zip",
+  "size": 39207,
+  "sha256": "d90eed31d89f3b4c15a202dc752d3f17008f0f67c9d52a19b762fe25372e96c3",
+  "source": "https://github.com/Providence-ghost/DRH-Mod-Hitboxes-and-Reach"
+}
