@@ -1,0 +1,14 @@
+{
+  "id": "frostgaard_cage_helper",
+  "name": "Frostgaard Cage Helper",
+  "version": "0.1.1",
+  "author": "sschwei1",
+  "description": "Shows which cage switch opens the Frostgaard 3-cage exit.",
+  "longDescription": "When a Frostgaard floor has the 3-cage exit room, displays a small badge underneath the character stats telling you which cage switch (`LEFT`, `MIDDLE`, or `RIGHT`) is the correct one.\n\nConfigurable in **Settings -> Mods**:\n- **Always Show**: Show `No cage exit` on floors without a 3-cage exit instead of hiding the overlay.\n- **Show Exit Tile ID**: Also show the floor's exit tile ID in the overlay.\n- **Overlay X / Overlay Y**: Adjust the overlay position.",
+  "api": "1.8",
+  "uses": [],
+  "url": "https://github.com/sschwei1/DRH-Mod-Frostgaard-Cage-Helper/releases/download/v0.1.1/frostgaard_cage_helper-0.1.1.zip",
+  "size": 16524,
+  "sha256": "9093affb45030dd0227e5ae4f498b4d695a545bbad16f4b525e6a79cd13d670e",
+  "source": "https://github.com/sschwei1/DRH-Mod-Frostgaard-Cage-Helper"
+}
