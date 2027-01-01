@@ -1,0 +1,17 @@
+{
+  "id": "chest_finder",
+  "name": "Chest Finder",
+  "version": "1.1.0",
+  "author": "Providence-Ghost",
+  "description": "Re-enters a dungeon until it holds the chests you want.",
+  "longDescription": "Pick your chests, press **Find Chests**, and the mod restarts the dungeon until floor 1 holds them. Then the run is yours to play.\n\n- **Find Chests button:** open a dungeon on the world map; the button sits next to Battle. The mod enters a private run, reads the chests and restarts until they match. The normal Battle button never restarts anything.\n- **Choose your chests:** Royal, Small, Rare, Uncommon or Common. Add a second chest, or leave it on **Disabled**. Picking the same chest twice asks for two of them.\n- **Two-floor dungeons:** only floor 1 is searched. With two chests selected, the mod asks first: **Accept** stops on a run with one of them, **Cancel** does nothing.\n- **Skip co-op chests** (on by default): chests in rooms where two or more players must hold pressure plates do not count.\n- **Auto restart** (default off): after a found run, once no chest is left on the results screen and its windows are closed, the mod searches again. **Restart after** sets the wait, from 0 to 30 seconds (default 6).\n- **Stop at any time:** press the on-screen **STOP** button or **F2**. The key can be changed in Settings > Controls.\n\nSettings are in Settings > Mods.\n\n**Good to know**\n\n- A search makes at most 30 tries, then stops. Press **Find Chests** again to go on.\n- At least 5 seconds pass between entering two runs, so a search is never faster than restarting by hand.\n- Boss dungeons have a fixed reward, so they have no Find Chests button.\n- Legendary chests cannot be searched.\n- The search enters and leaves runs on the game servers automatically. Use it at your own risk.\n\n**Based on another mod**\n\nThe restart method is adapted from [Auto Dungeon / Loot Manager](https://github.com/Drandoxy/DRH-Mod-Auto-Dungeon-Loot-Manager). Chest Finder does not replace it. The two have not been tested together: if you enable both, turn off its **Auto Next / Restart** while using Auto restart here.",
+  "api": "1.8",
+  "drh": "21",
+  "uses": [
+    "extends"
+  ],
+  "url": "https://github.com/Providence-ghost/DRH-Mod-Chest-Finder/releases/download/v1.1.0/chest_finder-1.1.0.zip",
+  "size": 33599,
+  "sha256": "b040c559701b371d68b232809d77b98f0e2658630eba4390df58466f72be1765",
+  "source": "https://github.com/Providence-ghost/DRH-Mod-Chest-Finder"
+}
